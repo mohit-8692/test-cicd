@@ -1,0 +1,17 @@
+name: cicd try
+
+on: 
+  push: 
+    branches: [main, master]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: greetings
+        run: echo"hello cicd"
+
+        
+    
+
