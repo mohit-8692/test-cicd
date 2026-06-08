@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: greetings
-        run: echo"hello cicd"
+        run: echo "hello cicd"
 
         
     
